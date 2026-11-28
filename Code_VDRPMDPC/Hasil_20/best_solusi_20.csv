@@ -1,0 +1,3 @@
+peringkat,algoritma,keterangan,populasi,iterasi_ditemukan,objective_detik,objective_menit,fitness,waktu_komputasi_detik,rute_van,sortie_drone(launch>pelanggan>rendezvous)
+1,BA,UNGGUL (objective terkecil),20,99,10962.00000000,182.7000,0.000091224229,0.00671940,0 16 17 13 14 18 12 7 9 5 6 19 2 15 3 0,17>20>13;14>11>12;12>10>7;7>8>5;5>4>19;2>1>15
+2,GWO,TIDAK UNGGUL,50,98,12825.17000000,213.7528,0.000077971676,0.06269400,0 3 15 2 12 10 8 4 7 9 14 17 18 16 0,3>1>15;2>19>12;10>11>8;8>5>4;4>6>7;14>20>17;17>13>18

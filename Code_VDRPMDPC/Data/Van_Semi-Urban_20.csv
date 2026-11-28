@@ -1,0 +1,23 @@
+Distances between 20 clients and the depot via the road network for a of Semi-Urban area;;Depot;Client 1;Client 2;Client 3;Client 4;Client 5;Client 6;Client 7;Client 8;Client 9;Client 10;Client 11;Client 12;Client 13;Client 14;Client 15;Client 16;Client 17;Client 18;Client 19;Client 20
+;;Leoforos Marathonos 50, Pikermi 19009;Leoforos Marathonos 94, Nea Makri 19005;Kanari 2, Nea Makri 19005;Alkionidos 6 Nea Makri 19005;Kefallinias 33, Nea Makri 19005;Artemidos 42-44, Nea Makri 19005;Iroon 4, Nea Makri 19005;Eparxiaki Odos Ekalis-Neas Makris 4, Nea Makri 19005;Leoforos Marathonos 134, Nea Makri 19005;Olympou 9-13, Nea Makri 19005;Nikolaou Paltiri, Nea Makri 19005;Afroditis 10-6, Nea Makri 19005;Mosaiou 57, Nea Makri 19005;Nikolaou Plastira 9, Nea Makri 19005;Troias 3, Nea Makri 19005;102h 4-10, Nea Makri 19005;Leoforos Posidonos 45-41 Nea Makri 19005;159h 32, Nea Makri 19005;Olympiados 5, Nea Makri;TRIKALON 75, Nea Makri 19005;Kountouriotou 18, Neos Boutzas 19005
+Depot;Leoforos Marathonos 50, Pikermi 19009;0.0;6.7;6.4;4.6;26.5;15.1;14.1;10.5;12.1;11.3;8.5;7.6;7.8;11.6;9.4;7.1;5.6;10.9;6.0;13.5;13.5
+Client 1;Leoforos Marathonos 94, Nea Makri 19005;6.7;0.0;10.4;5.5;21.2;22.3;19.6;15.9;17.6;16.8;14.0;13.1;13.3;17.1;14.9;8.2;10.2;15.2;11.5;17.7;19.4
+Client 2;Kanari 2, Nea Makri 19005;6.4;10.4;0.0;5.0;24.4;13.0;12.0;8.4;10.0;9.2;6.4;5.5;5.7;13.1;9.0;3.5;11.2;11.2;7.6;10.1;15.6
+Client 3;Alkionidos 6 Nea Makri 19005;4.6;5.5;5.0;0.0;24.0;18.6;17.6;13.9;15.6;14.8;12.4;11.1;11.2;15.1;12.6;2.7;9.2;13.0;9.4;15.7;17.4
+Client 4;Kefallinias 33, Nea Makri 19005;26.5;21.2;24.4;24.0;0.0;13.2;15.8;15.1;15.7;18.1;20.6;23.2;22.5;28.0;29.4;13.0;32.4;30.7;27.0;14.8;34.5
+Client 5;Artemidos 42-44, Nea Makri 19005;15.1;22.3;13.0;18.6;13.2;0.0;3.2;2.5;3.2;5.5;8.0;10.6;9.9;19.4;16.8;17.3;19.8;18.1;14.4;4.7;21.9
+Client 6;Iroon 4, Nea Makri 19005;14.1;19.6;12.0;17.6;15.8;3.2;0.0;2.2;2.3;4.6;7.1;9.7;9.0;14.6;15.9;16.4;18.9;17.2;13.5;4.1;21.0
+Client 7;Eparxiaki Odos Ekalis-Neas Makris 4, Nea Makri 19005;10.5;15.9;8.4;13.9;15.1;2.5;2.2;0.0;2.8;2.0;3.4;6.0;5.3;10.8;12.2;12.7;15.2;13.4;9.7;2.4;17.3
+Client 8;Leoforos Marathonos 134, Nea Makri 19005;12.1;17.6;10.0;15.6;15.7;3.2;2.3;2.8;0.0;2.6;5.1;7.8;7.1;16.6;13.9;14.5;17.0;15.2;11.5;1.9;19.1
+Client 9;Olympou 9-13, Nea Makri 19005;11.3;16.8;9.2;14.8;18.1;5.5;4.6;2.0;2.6;0.0;4.3;7.0;6.2;11.8;13.1;13.7;16.2;14.4;10.7;3.4;17.5
+Client 10;Nikolaou Paltiri, Nea Makri 19005;8.5;14.0;6.4;12.4;20.6;8.0;7.1;3.4;5.1;4.3;0.0;2.7;3.9;9.4;7.8;11.3;13.8;12.0;8.3;5.2;12.9
+Client 11;Afroditis 10-6, Nea Makri 19005;7.6;13.1;5.5;11.1;23.2;10.6;9.7;6.0;7.8;7.0;2.7;0.0;3.4;7.6;5.1;10.0;12.5;9.2;7.1;7.9;10.2
+Client 12;Mosaiou 57, Nea Makri 19005;7.8;13.3;5.7;11.2;22.5;9.9;9.0;5.3;7.1;6.2;3.9;3.4;0.0;12.4;9.6;10.1;12.6;10.8;7.1;7.2;14.7
+Client 13;Nikolaou Plastira 9, Nea Makri 19005;11.6;17.1;13.1;15.1;28.0;19.4;14.6;10.8;16.6;11.8;9.4;7.6;12.4;0.0;4.0;14.7;9.2;2.8;6.8;12.7;2.3
+Client 14;Troias 3, Nea Makri 19005;9.4;14.9;9.0;12.6;29.4;16.8;15.9;12.2;13.9;13.1;7.8;5.1;9.6;4.0;0.0;11.5;12.9;6.8;5.8;14.0;6.3
+Client 15;102h 4-10, Nea Makri 19005;7.1;8.2;3.5;2.7;13.0;17.3;16.4;12.7;14.5;13.7;11.3;10.0;10.1;14.7;11.5;0.0;11.9;12.0;8.3;14.6;15.2
+Client 16;Leoforos Posidonos 45-41 Nea Makri 19005;5.6;10.2;11.2;9.2;32.4;19.8;18.9;15.2;17.0;16.2;13.8;12.5;12.6;9.2;12.9;11.9;0.0;7.5;8.7;17.1;9.5
+Client 17;159h 32, Nea Makri 19005;10.9;15.2;11.2;13.0;30.7;18.1;17.2;13.4;15.2;14.4;12.0;9.2;10.8;2.8;6.8;12.0;7.5;0.0;4.2;15.3;3.3
+Client 18;Olympiados 5, Nea Makri;6.0;11.5;7.6;9.4;27.0;14.4;13.5;9.7;11.5;10.7;8.3;7.1;7.1;6.8;5.8;8.3;8.7;4.2;0.0;11.6;7.3
+Client 19;TRIKALON 75, Nea Makri 19005;13.5;17.7;10.1;15.7;14.8;4.7;4.1;2.4;1.9;3.4;5.2;7.9;7.2;12.7;14.0;14.6;17.1;15.3;11.6;0.0;18.4
+Client 20;Kountouriotou 18, Neos Boutzas 19005;13.5;19.4;15.6;17.4;34.5;21.9;21.0;17.3;19.1;17.5;12.9;10.2;14.7;2.3;6.3;15.2;9.5;3.3;7.3;18.4;0.0
